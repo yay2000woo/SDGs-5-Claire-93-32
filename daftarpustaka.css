@@ -1,0 +1,24 @@
+.dafpus1 {
+    width: 95%;
+    box-sizing: border-box;
+    margin: 24px auto;
+    padding: 24px;
+    border: 2px solid #cd4060;
+    border-radius: 16px;
+    background-color: #fff4f7;
+}
+
+.dafpus1 ol {
+    margin: 0;
+    padding-left: 32px;
+}
+
+.dafpus1 li {
+    margin-bottom: 12px;
+    padding-left: 8px;
+    overflow-wrap: anywhere;
+}
+
+.dafpus1 li:last-child {
+    margin-bottom: 0;
+}

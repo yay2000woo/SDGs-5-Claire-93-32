@@ -1,0 +1,153 @@
+:root {
+  --site-accent: #f22c35;
+  --site-ink: #dbeafe;
+  --site-panel: #17364b;
+  --site-panel-light: #17364b;
+  --site-panel-border: #dbeafe;
+}
+
+.beranda2,
+.beranda67,
+.beranda42,
+.beranda62,
+.tentang1,
+.dafpus1,
+.ips1,
+.sdgs1,
+.keterkaitan0,
+.keterkaitan1,
+.keterkaitan2,
+.keterkaitan3,
+.keterkaitan4 {
+  background-color: var(--site-panel);
+  border-color: var(--site-panel-border);
+  color: var(--site-ink);
+}
+
+.beranda3 {
+  background-color: var(--site-accent);
+  border-color: #fff;
+  color: #fff;
+}
+
+.sdgs1 {
+  background-color: var(--site-accent);
+}
+
+.flip-card-back,
+.tentang1-content > p,
+.info,
+.sdgs1 li,
+.text,
+.permasalahan0 p,
+.permasalahan1 p,
+.keterkaitan0 > p {
+  background-color: var(--site-panel-light);
+  border-color: var(--site-panel-border);
+  color: var(--site-ink);
+}
+
+.flip-card-back {
+  background-color: var(--site-panel);
+}
+
+.beranda2 h2,
+.beranda67 h2,
+.beranda42 h2,
+.beranda62 h2,
+.tentang1-content > h2,
+.info,
+.rowe,
+.cap67,
+.ips1 h2,
+.text,
+.text h2,
+.permasalahan0 h2,
+.permasalahan1 h2,
+.permasalahan0 p,
+.permasalahan1 p,
+.keterkaitan0 > h2,
+.keterkaitan0 > p,
+.keterkaitan1 h2,
+.keterkaitan1 p,
+.keterkaitan2 h2,
+.keterkaitan2 h3,
+.keterkaitan2 p,
+.keterkaitan3 h2,
+.keterkaitan3 h3,
+.keterkaitan3 p,
+.keterkaitan4 h2,
+.keterkaitan4 h3,
+.keterkaitan4 p,
+.flip-card-back,
+.flip-card-back h2,
+.flip-card-back p {
+  color: var(--site-ink);
+}
+
+.tentang1 > .img img,
+.replace img {
+  border-color: var(--site-accent);
+}
+
+.rowe {
+  border-bottom-color: rgba(219, 234, 254, 0.3);
+}
+
+.sdgs1 li::before {
+  background-color: #ffe1d8;
+  color: var(--site-accent);
+}
+
+.permasalahan0 p,
+.permasalahan1 p {
+  background-image: linear-gradient(to right, var(--site-accent) 50%, transparent 50%);
+}
+
+.permasalahan0 p:hover,
+.permasalahan1 p:hover {
+  color: var(--site-ink);
+}
+
+.table table,
+.pancasila2 table {
+  background-color: var(--site-panel-light);
+  color: var(--site-ink);
+}
+
+.table th,
+.table td,
+.pancasila2 th,
+.pancasila2 td {
+  border-color: rgba(219, 234, 254, 0.45);
+}
+
+.table th,
+.pancasila2 th {
+  background-color: var(--site-accent);
+  color: var(--site-ink);
+}
+
+.table tr:nth-child(even),
+.pancasila2 tr:nth-child(even) {
+  background-color: var(--site-panel);
+}
+
+.table tr:nth-child(odd):not(:first-child),
+.pancasila2 tr:nth-child(odd) {
+  background-color: var(--site-panel-light);
+}
+
+.pancasila2 th:hover,
+.pancasila2 td:hover {
+  background-color: #ffc9df;
+  color: var(--site-ink);
+}
+
+.dafpus1 a {
+  color: var(--site-ink);
+}
+
+.dafpus1 a:hover {
+  color: #fff;
+}

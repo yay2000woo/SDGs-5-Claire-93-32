@@ -1,0 +1,32 @@
+.permasalahan0 p,
+.permasalahan1 p {
+  box-sizing: border-box;
+  width: 85%;
+  margin: 24px auto;
+  padding: 20px;
+  border: 2px solid #cd4060;
+  border-radius: 12px;
+  text-align: justify;
+  background: linear-gradient(to right, #cd4060 50%, transparent 50%);
+  background-size: 200% 100%;
+  background-position: right;
+  transition: background-position 0.3s ease, color 0.3s ease;
+}
+
+.permasalahan0 p:hover,
+.permasalahan1 p:hover {
+  background-position: left;
+  color: #fff;
+}
+
+.permasalahan0 h2,
+.permasalahan1 h2 {
+  text-align: center;
+  font-family: "Matcha", sans-serif;
+  color: #cd4060;
+}
+
+.permasalahan0 {
+  text-align: center;
+}
+

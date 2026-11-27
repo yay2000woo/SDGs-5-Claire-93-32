@@ -1,0 +1,113 @@
+.tentang1 {
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    align-items: stretch;
+    gap: 0 8px;
+    box-sizing: border-box;
+    width: 95%;
+    margin: 30px auto;
+    padding: 24px;
+    border: 2px solid #3155a6;
+    border-radius: 20px;
+    background-color: #eff6ff;
+}
+
+.tentang1 > .img {
+    justify-self: center;
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    align-self: stretch;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 14px;
+}
+
+.tentang1-content {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.tentang1 > .img img {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    height: 100%;
+    object-fit: cover;
+    border: 2px solid #3155a6;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+.tentang1-content > h2 {
+    margin: 0;
+    color: #3155a6;
+    font-family: "Matcha", sans-serif;
+    font-size: 36px;
+    text-align: left;
+    transform-origin: left center;
+}
+
+.tentang1-content > p {
+    flex: 1;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 20px;
+    border-radius: 12px;
+    border: 2px solid #3155a6;
+    background-color: #dbeafe;
+    color: #3155a6;
+    white-space: pre-line;
+}
+
+.info {
+    display: grid;
+    align-content: space-evenly;
+    flex: 1;
+    min-height: 240px;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 18px 24px;
+    border-radius: 12px;
+    border: 2px solid #3155a6;
+    background-color: #dbeafe;
+    font-family: "Comic Neue Sans", sans-serif;
+    font-size: 18px;
+    line-height: 1.2;
+}
+
+.rowe {
+    display: grid;
+    grid-template-columns: minmax(100px, 0.45fr) minmax(0, 1.55fr);
+    align-items: center;
+    gap: 12px;
+    margin: 0;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(49, 85, 166, 0.25);
+    color: #3155a6;
+}
+
+.rowe:last-child {
+    border-bottom: 0;
+}
+
+.cap67 {
+    color: #3155a6;
+}
+
+.isii2 {
+    text-align: right;
+}
+
+@media (max-width: 760px) {
+    .tentang1 {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .tentang1 > .img img {
+        height: auto;
+        margin: 0 auto;
+    }
+}

@@ -1,0 +1,50 @@
+.ips-media {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    width: 95%;
+    max-width: 1100px;
+    margin: 24px auto;
+}
+
+.ips1 {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    width: 100%;
+    padding: 20px;
+    background-color: #eadcf7;
+    border: 3px solid #4b176d;
+    border-radius: 12px;
+}
+
+ .ips1 h2 {
+    margin: 0 0 16px;
+    color: #4b176d;
+    font-family: "Matcha", sans-serif;
+    font-size: 24px;
+    text-align: center;
+}
+
+ .ips1 img {
+    display: block;
+    width: 70%;
+    max-width: 520px;
+    height: auto;
+    margin: 0 auto;
+    border: 2px solid #4b176d;
+    border-radius: 6px;
+}
+
+.ips1 video {
+    display: block;
+    width: 100%;
+    margin: auto 0;
+}
+
+@media (max-width: 760px) {
+    .ips-media {
+        grid-template-columns: 1fr;
+    }
+}
